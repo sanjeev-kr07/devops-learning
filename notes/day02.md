@@ -1,0 +1,17 @@
+# Day 1 – Linux Useful commands
+- pwd : Prints present working directory.
+- s -la : ls will list files, -l will give long format, -a is to show hidden file.
+- cd : Change directory.
+- mkdir -p : make directory, -p helps to create directories in one go (even if any child directory doesnt exists).
+- touch : helps to create empty files. 
+- cp: copy files and directory. -r helps fopy directories and sub directories and files (in same structure)
+- mv : move files and folder.
+- rm -r : remove (Delete) files, -r to deltec entire directory and sub files and folders.
+- cat : cat command helps to view the file content.
+- less : less is also to view content but gives more options to scroll and do more stuffs. 
+- head : head witout -n will give top 10 lines of the file, and -n helps to provide number of lines. 
+- tail -f : tail is reverse of head and -n helps to provide number of lines, -f is used when we want to watch file live (like log files, for live updates).
+- grep : grep helps to find in file content , -i to ignore case, -v used tofind words except that word (like grep -v error error.log : will return everything except error),-c helps count the word we are searching.
+- find : helps to find the file with -name "filename".
+- pipes (|) :  is used to provide previous command output to next command.
+- redirects (>, >>) : ">" overwrites the content, ">>" start from the end of the file.

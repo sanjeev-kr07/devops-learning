@@ -5,5 +5,5 @@
 - Container vs VM: (2–3 lines in your own words)
 
 # Container vs VM
-Container is a process (application) running on computers Operating System, It only packages required libraries and files and doesnt have its own OS.
-VM is more like a Software copy of entire computer system which has its on OS.
+- Container is a process (application) running on computers Operating System, It only packages required libraries and files and doesnt have its own OS.
+- VM is more like a Software copy of entire computer system which has its own OS.
