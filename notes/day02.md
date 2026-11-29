@@ -1,4 +1,4 @@
-# Day 1 – Linux Useful commands
+# Day 2 – Linux Useful commands
 - pwd : Prints present working directory.
 - s -la : ls will list files, -l will give long format, -a is to show hidden file.
 - cd : Change directory.

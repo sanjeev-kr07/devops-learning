@@ -1,0 +1,15 @@
+# Day 3 – chmod and permissions
+- chmod is used to change permission for file & directories, every file has permissions somthing like below:
+    - '-'  : files && 'd' : directories.
+    - rw- : First three letters are for Owners (user).
+    - r-- : Next three letters are for Groups.
+    - r-x : Last three are for Everyone else.
+- Eg Persmission for a file : -rwx--xr-x (ls -l: command to check permission)
+- In numbers permissions are like : For read it is 4, for Write it is 2 and for execute it is 1.
+    - so permission for -rwx--xr-x can be calculated as: 4+2+1,1,4+1 = 715.
+    - we can change the permission of any file or Directory by using any two:
+        - chmod u+x file.txt (u stands for user and x means we provide execute permission to user).
+        - chmod 755 file.txt (755 : rwxr-xr-x).
+- What's the difference between kill and kill -9? 
+    - Kill (SIGTERM): kills the process politely.
+    - kill -9(SIGKILL): Terminates the process immediately.
