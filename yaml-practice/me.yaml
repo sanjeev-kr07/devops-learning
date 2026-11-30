@@ -1,0 +1,16 @@
+name: Sanjeev Kumar
+skills: 
+  - Java
+  - Spring Boot
+  - Microservices
+  - Docker
+  - Kubernetes
+address:
+  street: Assisi rod
+  city: Bangalore
+  state: Karnataka
+  country: India
+bio: |
+  Sanjeev Kumar is a seasoned software engineer with expertise in Java and Spring Boot. 
+  He has extensive experience in building scalable microservices architectures and deploying applications using Docker and Kubernetes. 
+  Sanjeev is passionate about technology and continuously seeks to improve his skills and knowledge in the field of software development.
